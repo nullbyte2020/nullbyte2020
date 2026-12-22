@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360">
+<defs>
+<radialGradient id="bg" cx=".81" cy=".38" r=".72"><stop stop-color="#123655"/><stop offset=".6" stop-color="#101935"/><stop offset="1" stop-color="#090d20"/></radialGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.1" fill="#57709c" opacity=".48"/></pattern>
+<linearGradient id="s"><stop stop-color="#46efd4"/><stop offset="1" stop-color="#89acff"/></linearGradient>
+<style>text{font-family:Arial,sans-serif;fill:white}.mono{font-family:Consolas,monospace;letter-spacing:2px;fill:#5ef1d6;font-size:18px}.spin{animation:turn 9s linear infinite}.light{animation:pulse 3s ease-in-out infinite}@keyframes turn{to{transform:rotate(360deg)}}@keyframes pulse{50%{opacity:.25}}@media(prefers-reduced-motion:reduce){.spin,.light{animation:none}}</style>
+</defs>
+<rect width="1000" height="360" fill="url(#bg)" rx="20"/><rect x="580" width="400" height="267" fill="url(#grid)"/>
+<g transform="translate(806 135)" stroke="#56e8da" fill="none">
+<circle r="115" opacity=".32" stroke-dasharray="2 6" stroke-width="5"/><circle r="97" opacity=".35"/><circle r="76" opacity=".25"/>
+<g class="spin"><path d="M-97 0a97 97 0 0 1 97-97M97 0a97 97 0 0 1-97 97" stroke-width="3"/><circle cx="-97" r="6" fill="#5cf4dd"/><circle cx="97" r="6" fill="#5cf4dd"/></g>
+<path d="M0-60L51-41V-6Q51 38 0 62Q-51 38-51-6V-41Z" stroke="url(#s)" stroke-width="4" fill="#101934"/>
+<path d="M-15-16L-32 0L-15 16M15-16L32 0L15 16M6-24L-6 24" stroke="white" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<g class="light" fill="#65ffdc"><circle cx="81" cy="-81" r="5"/><circle cx="-81" cy="81" r="5"/></g></g>
+<text class="mono" x="42" y="52">~/ NULLBYTE2020 <tspan class="light">▌</tspan></text>
+<text x="39" y="123" font-size="54" font-weight="700" letter-spacing="-2">Amr Sameh Mohamed</text>
+<text x="42" y="172" font-size="30" style="fill:url(#s)" font-weight="bold">Senior Cybersecurity &amp; DFIR Engineer</text>
+<text x="43" y="220" font-size="22" style="fill:#c3cde8">Full-stack developer  •  CEH  /  CNSP  •  Cairo, Egypt</text>
+<path d="M40 270H960" stroke="#334364"/>
+<g transform="translate(43 300)"><path d="M0 12a12 12 0 1 0 24 0a12 12 0 1 0-24 0M21 21l9 9M5 12h4l3-6 3 12 3-6h2" fill="none" stroke="#50ebce" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><text x="45" y="22" font-size="20" font-weight="bold">Investigations</text></g><g transform="translate(279 300)"><path d="M0 25V12h30v13ZM6 12V7a9 9 0 0 1 18 0v5M15 17v4" fill="none" stroke="#b497ff" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><text x="45" y="22" font-size="20" font-weight="bold">App security</text></g><g transform="translate(492 300)"><path d="M0 16h6l5-14 7 27 5-13h8" fill="none" stroke="#ffbd76" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><text x="45" y="22" font-size="20" font-weight="bold">Threat hunting</text></g><g transform="translate(734 300)"><path d="M9 4L0 14l9 10M23 4l9 10-9 10M19 0l-6 28" fill="none" stroke="#73bcff" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><text x="45" y="22" font-size="20" font-weight="bold">Development</text></g></svg>
