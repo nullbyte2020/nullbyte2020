@@ -1,73 +1,33 @@
-<div align="center">
+<img src="./identity.svg" width="100%" alt="Amr Sameh Mohamed | Senior Cybersecurity &amp; DFIR Engineer | Cairo, Egypt | CEH and CNSP">
 
-# Hi there, I'm Amr Sameh Mohamed 👋
-### 🛡️ Senior Cybersecurity & DFIR Engineer | Threat Hunter | Malware Analyst
+<p><a href="https://www.linkedin.com/in/amr-sameh-mohamed-9b01808b/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:amrsameh2012@gmail.com">Email</a> &nbsp; · &nbsp; <a href="https://github.com/nullbyte2020?tab=repositories">Repositories</a></p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/amr-sameh-mohamed-9b01808b)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amrsameh2012@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nullbyte2020)
+<p>I investigate security incidents and build web applications. When an alert points to an unusual API request, I follow it through the application code, check the authorization rules, and compare what I find with endpoint and network evidence.</p>
 
-</div>
+<h2>Selected work</h2>
 
----
+<h3><a href="https://github.com/nullbyte2020/certified-ad-pentester">Active Directory lab ↗</a></h3>
+<p>An Arabic-language collection of lab tools for studying LDAP and Kerberos in Active Directory. Designed for isolated training environments.</p>
 
-### 🔍 Professional Overview
-Senior Cybersecurity & DFIR Engineer with **7+ years of hands-on experience** safeguarding mission-critical systems and national infrastructure across defense, healthcare, and enterprise sectors.
+<h3>Enterprise security monitoring</h3>
+<p>I brought firewall and endpoint events together in Wazuh so investigators could compare activity on a Windows host with traffic observed by pfSense and Suricata.</p>
 
-Specialized in:
-- **Digital Forensics & Incident Response (DFIR):** End-to-end incident handling, forensic acquisition, memory analysis, anomaly correlation, and root-cause eradication.
-- **Threat Hunting & Malware Analysis:** Proactive APT tracking, static/dynamic reverse engineering, extracting IOCs, and mapping to **MITRE ATT&CK**.
-- **SecOps & Automation:** Developing automated SOAR playbooks, custom detection engineering across **SIEM (Splunk, QRadar)** and **EDR**, reducing MTTR by 50% using **Python, PowerShell, and Bash**.
-- **Infrastructure & AppSec:** Vulnerability assessments (SAST/DAST), Next-Gen Firewalls (Fortinet, Cisco, Palo Alto), Active Directory security, and OWASP Top 10 mitigation.
+<h3>Customer support portal</h3>
+<p>I connected a WordPress portal to Zoho Desk through its API, linking the customer-facing site to the support team’s ticketing workflow.</p>
 
----
+<h2>Investigation toolkit</h2>
+<table>
+<tr><th align="left">Question</th><th align="left">Tools I use</th></tr>
+<tr><td>What ran on the host?</td><td>Sysmon, Defender, CrowdStrike Falcon</td></tr>
+<tr><td>What remains in memory or on disk?</td><td>Volatility, YARA</td></tr>
+<tr><td>Which systems communicated?</td><td>Zeek, Wireshark, Suricata</td></tr>
+<tr><td>Where else did this happen?</td><td>Splunk, QRadar, Wazuh, Sigma</td></tr>
+</table>
 
-### 🛠️ Core Competencies & Toolchain
+<details><summary><strong>Software engineering background</strong></summary>
+<p>I build and deploy applications with Laravel, Node.js, React, Vue, MySQL and Docker. My security reviews focus on how services authenticate users, enforce permissions and handle data from third-party APIs.</p>
+<p>BSc in Computer Engineering · Military Technical College, Egypt · 2017</p>
+</details>
 
-```
-├── DFIR & Hunting    : Wireshark, Zeek, Volatility, OSQuery, Splunk, IBM QRadar, MISP, STIX/TAXII
-├── Malware Analysis  : Static & Dynamic Analysis, Ghidra, x64dbg, Process Hacker, YARA
-├── Automation        : Python, PowerShell, Bash, SOAR Playbooks, REST APIs
-├── Defensive Eng.    : FortiGate, Cisco NGFW, Palo Alto, WAF, IDS/IPS, EDR Solutions
-├── Frameworks & GRC  : MITRE ATT&CK, Cyber Kill Chain, NIST CSF/RMF, ISO 27001, FAIR™
-└── Infrastructure    : Linux (Debian/RHEL), Windows Server, Active Directory Hardening, Azure, GCP
-```
-
----
-
-### 📜 Verified Industry Certifications
-
-- **Offensive & Threat Hunting:**
-  - Certified Ethical Hacker (CEH) – EC-Council
-  - Certified Active Directory Penetration Tester – CyberTalents
-  - CyberTalents Certified Threat Hunter
-  - Certified Incident Responder – CyberTalents
-  - Cybersecurity Bootcamp – CyberTalents
-- **Application & Cloud Security:**
-  - Certified AppSec Practitioner (CAP) – The SecOps Group
-  - Certified Network Security Practitioner (CNSP) – The SecOps Group
-  - Microsoft Cybersecurity Analyst – Microsoft
-  - Google Cloud Cybersecurity & Google Cybersecurity Professional Certificate
-  - FortiGate Administrator – Fortinet
-  - Palo Alto Networks Cybersecurity
-- **Governance & Risk Management:**
-  - Foundations of Cyber Risk Management and FAIR™ – FAIR Institute
-  - Foundations of NIST Cybersecurity Frameworks & RMF – Packt
-- **Networking & Engineering Foundations:**
-  - Cisco Certified Network Professional (CCNP) & CCNA
-  - IBM DevOps and Software Engineering
-
----
-
-### 📊 GitHub Activity & Statistics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nullbyte2020&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Amr Sameh Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nullbyte2020&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
-
----
-
-<div align="center">
-  <i>"Proactive Defense Through Relentless Hunting and Smart Automation."</i>
-</div>
+<h2>Current research</h2>
+<p>How should an AI agent decide whether it can act on a user’s behalf? I’m exploring prompt injection and how applications can enforce permissions when an agent calls an external API.</p>
